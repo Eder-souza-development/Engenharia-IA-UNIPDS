@@ -1,0 +1,25 @@
+# dependências e builds
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+.venv/
+venv/
+
+# segredos
+.env
+.env.*
+!.env.example
+
+# repositório git independente (clone separado)
+Machine-Learning-Template/
+
+# dados/binarios do Neo4j (volumes docker)
+**/neo4j/data/
+**/neo4j/logs/
+**/neo4j/plugins/
+
+# configs MCP locais com tokens/chaves (use .mcp.example.json como modelo)
+grafana-mcp/.mcp.json
+playwright-navegacao/.mcp.json
