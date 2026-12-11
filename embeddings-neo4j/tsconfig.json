@@ -1,0 +1,59 @@
+{
+  "compilerOptions": {
+    // Target and Module Settings
+    // Versão do JavaScript gerada/assumida (ES2022 suporta top-level await)
+    "target": "ES2022",
+    // Usa módulos ES (import/export), coerente com "type": "module" no package.json
+    "module": "ESNext",
+    // Bibliotecas de tipos embutidas disponíveis (sem DOM, pois roda em Node)
+    "lib": ["ES2022"],
+
+    // Module Resolution
+    // Resolve imports como um bundler; permite importar com extensão .ts
+    "moduleResolution": "bundler",
+    // Permite escrever `import ... from "./x.ts"` (necessário com strip-types do Node)
+    "allowImportingTsExtensions": true,
+    // Permite importar arquivos .json
+    "resolveJsonModule": true,
+
+    // Emit Settings (No compilation - Node.js experimental stripping)
+    // Não gera arquivos .js: o tsc só checa tipos; o Node executa o .ts direto
+    "noEmit": true,
+
+    // Interop and Compatibility
+    // Facilita importar pacotes CommonJS como se fossem ESM
+    "esModuleInterop": true,
+    // Permite `import x from` em módulos sem export default explícito
+    "allowSyntheticDefaultImports": true,
+    // Erro se o mesmo arquivo for importado com maiúsculas/minúsculas diferentes
+    "forceConsistentCasingInFileNames": true,
+
+    // Type Checking - Strict Mode
+    // Liga todas as checagens estritas de tipo
+    "strict": true,
+    // Erro para variáveis locais não usadas
+    "noUnusedLocals": true,
+    // Erro para parâmetros de função não usados
+    "noUnusedParameters": true,
+    // Erro se uma função retorna valor em alguns caminhos e em outros não
+    "noImplicitReturns": true,
+    // Erro se um case de switch "cai" no próximo sem break
+    "noFallthroughCasesInSwitch": true,
+    // Acesso por índice (arr[0]) passa a incluir `undefined` no tipo
+    "noUncheckedIndexedAccess": true,
+
+    // Advanced Options
+    // Não checa tipos dentro de node_modules (compilação mais rápida)
+    "skipLibCheck": true,
+    // Exige que cada arquivo seja transpilável sozinho (requisito do strip-types)
+    "isolatedModules": true,
+
+    // Type Definitions
+    // Carrega só os tipos do Node.js
+    "types": ["node"]
+  },
+  // Pastas ignoradas pelo TypeScript
+  "exclude": [
+    "node_modules",
+  ]
+}

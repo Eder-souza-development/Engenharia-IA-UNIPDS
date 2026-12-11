@@ -1,0 +1,34 @@
+# Sobe um Neo4j local que serve como banco de vetores/grafos para o projeto.
+# Comandos (via package.json): npm run infra:up  /  npm run infra:down
+version: '3.8'
+
+services:
+  neo4j:
+    # Versão Community 5.14.0 (suporta índices vetoriais)
+    image: neo4j:5.14.0-community
+    container_name: neo4j
+    # Reinicia automaticamente, exceto se for parado manualmente
+    restart: unless-stopped
+    # Pastas locais mapeadas para dentro do container (os dados persistem no seu disco)
+    volumes:
+      - ./neo4j/data:/data          # arquivos do banco de dados
+      - ./neo4j/logs:/logs          # logs do Neo4j
+      - ./neo4j/plugins:/plugins    # plugins (aqui está o apoc.jar)
+      - ./import:/var/lib/neo4j/import  # pasta usada por import/export de arquivos (APOC)
+    ports:
+      - "7474:7474"  # Neo4j Browser
+      - "7687:7687"  # Bolt Protocol (for queries)
+    environment:
+      # Credenciais iniciais no formato usuario/senha. Devem coincidir com NEO4J_USER e
+      # NEO4J_PASSWORD do arquivo .env. Troque a senha fora de ambiente de estudo!
+      - NEO4J_AUTH=neo4j/password
+      # Instala o plugin APOC (biblioteca de procedimentos utilitários do Neo4j)
+      - NEO4JLABS_PLUGINS=["apoc"]
+      # Permite ao APOC importar arquivos da pasta import
+      - NEO4J_apoc_import_file_enabled=true
+      # CALL apoc.export.csv.all("/var/lib/neo4j/import/neo4j-export.csv", {})
+      # mv /var/lib/neo4j/import/neo4j-export.csv /data/neo4j-export.csv
+      # Permite ao APOC exportar arquivos (ex.: o CSV do comando acima)
+      - NEO4J_apoc_export_file_enabled=true
+      # Faz o APOC respeitar a configuração de diretório de import do próprio Neo4j
+      - NEO4J_apoc_import_file_use__neo4j__config=true
