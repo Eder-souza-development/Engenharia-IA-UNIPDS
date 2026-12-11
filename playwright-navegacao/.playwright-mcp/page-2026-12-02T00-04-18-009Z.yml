@@ -1,0 +1,140 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e10]:
+          - 'heading "Call4Papers NodeBR #35 - Dores e Sucessos - 23/09/17" [level=1] [ref=e12]'
+          - generic [ref=e13]: Todas as palestras terão 30 minutos de duraçãoPreencha todos os campos obrigatóriosCadastre um email que seja de uso diário,pois a confirmação da palestra será feita através deleO evento ocorrerá em 23/09/17 das 10:00 às 14:00este formulário ficará ativo até dia 16/09
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - generic [ref=e17]:
+              - generic [ref=e19]:
+                - text: eder.d.s.souza@gmail.com
+                - link "Mudar de conta" [ref=e20] [cursor=pointer]:
+                  - /url: https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSc4jgNpCxR501xpke8533qbLT0Z6PWOc1Pu4Y3odIkLHpSOMQ/viewform?usp%3Dsend_form&service=wise
+              - generic [ref=e21]:
+                - img "Seu e-mail e sua Conta do Google não fazem parte da resposta." [ref=e22]
+                - generic [ref=e26]: Não compartilhado
+            - generic [ref=e27] [cursor=pointer]
+          - generic [aria-hidden] [ref=e31]: "* Indica uma pergunta obrigatória"
+      - list [ref=e32]:
+        - listitem [ref=e33]:
+          - heading "Informações sobre a Palestra" [level=2] [ref=e35]
+        - listitem [ref=e36]:
+          - generic [ref=e38]:
+            - heading "Titulo Pergunta obrigatória" [level=3] [ref=e41]:
+              - generic [ref=e42]: Titulo
+              - generic "Pergunta obrigatória" [ref=e43]: "*"
+            - generic [ref=e48]:
+              - textbox "Titulo Pergunta obrigatória" [ref=e49]
+              - generic [aria-hidden]: Sua resposta
+        - listitem [ref=e51]:
+          - generic [ref=e53]:
+            - heading "Descrição / Tópicos da Apresentação Pergunta obrigatória" [level=3] [ref=e56]:
+              - generic [ref=e57]: Descrição / Tópicos da Apresentação
+              - generic "Pergunta obrigatória" [ref=e58]: "*"
+            - generic [ref=e61]:
+              - generic [aria-hidden]: Sua resposta
+              - textbox "Descrição / Tópicos da Apresentação Pergunta obrigatória" [ref=e63]
+        - listitem [ref=e65]:
+          - heading "Contato" [level=2] [ref=e67]
+        - listitem [ref=e68]:
+          - generic [ref=e70]:
+            - heading "Seu Nome Pergunta obrigatória" [level=3] [ref=e73]:
+              - generic [ref=e74]: Seu Nome
+              - generic "Pergunta obrigatória" [ref=e75]: "*"
+            - generic [ref=e80]:
+              - textbox "Seu Nome Pergunta obrigatória" [ref=e81]
+              - generic [aria-hidden]: Sua resposta
+        - listitem [ref=e83]:
+          - generic [ref=e85]:
+            - heading "Seu Telefone Pergunta obrigatória" [level=3] [ref=e88]:
+              - generic [ref=e89]: Seu Telefone
+              - generic "Pergunta obrigatória" [ref=e90]: "*"
+            - generic [ref=e95]:
+              - textbox "Seu Telefone Pergunta obrigatória" [ref=e96]
+              - generic [aria-hidden]: Sua resposta
+        - listitem [ref=e98]:
+          - generic [ref=e100]:
+            - heading "Seu Email Pergunta obrigatória" [level=3] [ref=e103]:
+              - generic [ref=e104]: Seu Email
+              - generic "Pergunta obrigatória" [ref=e105]: "*"
+            - generic [ref=e110]:
+              - textbox "Seu Email Pergunta obrigatória" [ref=e111]
+              - generic [aria-hidden]: Sua resposta
+        - listitem [ref=e113]:
+          - generic [ref=e115]:
+            - heading "Mini Biografia Pergunta obrigatória" [level=3] [ref=e118]:
+              - generic [ref=e119]: Mini Biografia
+              - generic "Pergunta obrigatória" [ref=e120]: "*"
+            - generic [ref=e123]:
+              - generic [aria-hidden]: Sua resposta
+              - textbox "Mini Biografia Pergunta obrigatória" [ref=e125]
+        - listitem [ref=e127]:
+          - generic [ref=e129]:
+            - heading "Github/Linkedin/blog Pergunta obrigatória" [level=3] [ref=e132]:
+              - generic [ref=e133]: Github/Linkedin/blog
+              - generic "Pergunta obrigatória" [ref=e134]: "*"
+            - generic [ref=e139]:
+              - textbox "Github/Linkedin/blog Pergunta obrigatória" [ref=e140]
+              - generic [aria-hidden]: Sua resposta
+        - listitem [ref=e142]:
+          - heading "Participação em edições anteriores" [level=2] [ref=e144]
+        - listitem [ref=e145]:
+          - generic [ref=e147]:
+            - heading "Você já participou do NodeBR? Pergunta obrigatória" [level=3] [ref=e150]:
+              - generic [ref=e151]: Você já participou do NodeBR?
+              - generic "Pergunta obrigatória" [ref=e152]: "*"
+            - radiogroup "Você já participou do NodeBR? Pergunta obrigatória" [ref=e155]:
+              - generic [ref=e156]:
+                - generic [ref=e159]:
+                  - radio "Sim, como participante" [ref=e161] [cursor=pointer]
+                  - generic [ref=e164]: Sim, como participante
+                - generic [ref=e169]:
+                  - radio "Sim, como palestrante" [ref=e171] [cursor=pointer]
+                  - generic [ref=e174]: Sim, como palestrante
+                - generic [ref=e179]:
+                  - radio "Não" [ref=e181] [cursor=pointer]
+                  - generic [ref=e184]: Não
+        - listitem [ref=e187]:
+          - generic [ref=e189]:
+            - heading "Quantas vezes já palestrou ? Pergunta obrigatória" [level=3] [ref=e192]:
+              - generic [ref=e193]: Quantas vezes já palestrou ?
+              - generic "Pergunta obrigatória" [ref=e194]: "*"
+            - radiogroup "Quantas vezes já palestrou ? Pergunta obrigatória" [ref=e197]:
+              - generic [ref=e198]:
+                - generic [ref=e201]:
+                  - radio "Está será minha primeira vez" [ref=e203] [cursor=pointer]
+                  - generic [ref=e206]: Está será minha primeira vez
+                - generic [ref=e211]:
+                  - radio "Menos de três vezes" [ref=e213] [cursor=pointer]
+                  - generic [ref=e216]: Menos de três vezes
+                - generic [ref=e221]:
+                  - radio "Mais de três vezes" [ref=e223] [cursor=pointer]
+                  - generic [ref=e226]: Mais de três vezes
+      - generic [ref=e229]:
+        - generic [ref=e230]:
+          - button "Enviar" [ref=e232] [cursor=pointer]
+          - button "Limpar formulário" [ref=e237] [cursor=pointer]
+        - generic [ref=e241]: Nunca envie senhas pelo Google Formulários.
+    - generic [ref=e242]:
+      - generic [ref=e243]:
+        - text: Este conteúdo não foi criado nem aprovado pelo Google. -
+        - button "Entre em contato com o proprietário do formulário" [ref=e244]
+        - text: "-"
+        - link "Termos de Serviço" [ref=e245] [cursor=pointer]:
+          - /url: https://policies.google.com/terms
+        - text: "-"
+        - link "Política de Privacidade" [ref=e246] [cursor=pointer]:
+          - /url: https://policies.google.com/privacy
+        - paragraph [ref=e247]:
+          - text: Este formulário parece suspeito?
+          - link "Denunciar" [ref=e248] [cursor=pointer]:
+            - /url: https://docs.google.com/forms/u/0/d/e/1FAIpQLSc4jgNpCxR501xpke8533qbLT0Z6PWOc1Pu4Y3odIkLHpSOMQ/abuse
+      - link [ref=e250] [cursor=pointer]:
+        - /url: //www.google.com/forms/about/?utm_source=product&utm_medium=forms_logo&utm_campaign=forms
+        - img "Google" [ref=e251]
+        - text: Formulários
+  - generic [ref=e255]:
+    - button "ajuda e feedback" [ref=e256] [cursor=pointer]
+    - tooltip [aria-hidden] [ref=e259]: Ajuda e feedback

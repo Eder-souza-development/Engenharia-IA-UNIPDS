@@ -1,0 +1,131 @@
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - generic [ref=f2e6]:
+      - generic [ref=f2e8]:
+        - generic [ref=f2e10]:
+          - 'heading "Call4Papers NodeBR #35 - Dores e Sucessos - 23/09/17" [level=1] [ref=f2e12]'
+          - generic [ref=f2e13]: Todas as palestras terão 30 minutos de duraçãoPreencha todos os campos obrigatóriosCadastre um email que seja de uso diário,pois a confirmação da palestra será feita através deleO evento ocorrerá em 23/09/17 das 10:00 às 14:00este formulário ficará ativo até dia 16/09
+        - generic [ref=f2e15]:
+          - generic [ref=f2e16]:
+            - generic [ref=f2e17]:
+              - generic [ref=f2e19]:
+                - text: eder.d.s.souza@gmail.com
+                - link "Mudar de conta" [ref=f2e20] [cursor=pointer]:
+                  - /url: https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSc4jgNpCxR501xpke8533qbLT0Z6PWOc1Pu4Y3odIkLHpSOMQ/viewform&service=wise
+              - generic [ref=f2e21]:
+                - img "Seu e-mail e sua Conta do Google não fazem parte da resposta." [ref=f2e22]
+                - generic [ref=f2e26]: Não compartilhado
+            - status [ref=f2e242] [cursor=pointer]:
+              - generic [ref=f2e246]: Rascunho salvo.
+          - generic [aria-hidden] [ref=f2e31]: "* Indica uma pergunta obrigatória"
+      - list [ref=f2e32]:
+        - listitem [ref=f2e33]:
+          - heading "Informações sobre a Palestra" [level=2] [ref=f2e35]
+        - listitem [ref=f2e36]:
+          - generic [ref=f2e38]:
+            - heading "Titulo Pergunta obrigatória" [level=3] [ref=f2e41]:
+              - generic [ref=f2e42]: Titulo
+              - generic "Pergunta obrigatória" [ref=f2e43]: "*"
+            - textbox "Titulo Pergunta obrigatória" [ref=f2e49]: "Web AI Além do Chat: Algoritmos Genéticos, RL e Transformers.js"
+        - listitem [ref=f2e51]:
+          - generic [ref=f2e53]:
+            - heading "Descrição / Tópicos da Apresentação Pergunta obrigatória" [level=3] [ref=f2e56]:
+              - generic [ref=f2e57]: Descrição / Tópicos da Apresentação
+              - generic "Pergunta obrigatória" [ref=f2e58]: "*"
+            - textbox "Descrição / Tópicos da Apresentação Pergunta obrigatória" [ref=f2e63]: "Web AI não é só “chamar uma API de LLM”. Nesta palestra, você vai explorar um kit prático para criar funcionalidades de IA que rodam diretamente no navegador e no Node.js—sem custo por requisição e com privacidade como padrão. Você vai além do chat com Algoritmos Genéticos (otimização), Reinforcement Learning (agentes que tomam decisões) e Transformers.js como runtime para executar modelos baseados em transformers em JavaScript para visão, embeddings, classificação e muito mais. Você também verá como adicionar uma camada local de conhecimento usando SQLite compilado para WebAssembly para viabilizar experiências de RAG totalmente no dispositivo. Temário - Web AI sem lock-in: o que já dá para fazer hoje - Algoritmos Genéticos: otimização rápida e busca criativa - Reinforcement Learning: agentes que aprendem por tentativa e recompensa - Transformers.js: executando modelos transformer no browser/Node (não só chat) - RAG local: embeddings + recuperação + SQLite/WASM - Deploy para mobile/desktop: Workers, performance e padrões de UX"
+        - listitem [ref=f2e65]:
+          - heading "Contato" [level=2] [ref=f2e67]
+        - listitem [ref=f2e68]:
+          - generic [ref=f2e70]:
+            - heading "Seu Nome Pergunta obrigatória" [level=3] [ref=f2e73]:
+              - generic [ref=f2e74]: Seu Nome
+              - generic "Pergunta obrigatória" [ref=f2e75]: "*"
+            - textbox "Seu Nome Pergunta obrigatória" [ref=f2e81]: Erick Wendel
+        - listitem [ref=f2e83]:
+          - generic [ref=f2e85]:
+            - heading "Seu Telefone Pergunta obrigatória" [level=3] [ref=f2e88]:
+              - generic [ref=f2e89]: Seu Telefone
+              - generic "Pergunta obrigatória" [ref=f2e90]: "*"
+            - generic [ref=f2e95]:
+              - textbox "Seu Telefone Pergunta obrigatória" [ref=f2e96]
+              - generic [aria-hidden]: Sua resposta
+        - listitem [ref=f2e98]:
+          - generic [ref=f2e100]:
+            - heading "Seu Email Pergunta obrigatória" [level=3] [ref=f2e103]:
+              - generic [ref=f2e104]: Seu Email
+              - generic "Pergunta obrigatória" [ref=f2e105]: "*"
+            - generic [ref=f2e110]:
+              - textbox "Seu Email Pergunta obrigatória" [ref=f2e111]
+              - generic [aria-hidden]: Sua resposta
+        - listitem [ref=f2e113]:
+          - generic [ref=f2e115]:
+            - heading "Mini Biografia Pergunta obrigatória" [level=3] [ref=f2e118]:
+              - generic [ref=f2e119]: Mini Biografia
+              - generic "Pergunta obrigatória" [ref=f2e120]: "*"
+            - textbox "Mini Biografia Pergunta obrigatória" [ref=f2e125]: Erick Wendel é um colaborador coração do projeto do Node.js, keynote speaker e educador profissional. Ele já realizou mais de 100 palestras técnicas em mais de 20 países ao redor do mundo. Foi reconhecido como Especialista em Node.js com os prêmios Google Developer Expert, Microsoft MVP e GitHub Stars. Erick Wendel já treinou mais de 100.000 pessoas em todo o mundo através de sua própria empresa, https://ew.academy
+        - listitem [ref=f2e127]:
+          - generic [ref=f2e129]:
+            - heading "Github/Linkedin/blog Pergunta obrigatória" [level=3] [ref=f2e132]:
+              - generic [ref=f2e133]: Github/Linkedin/blog
+              - generic "Pergunta obrigatória" [ref=f2e134]: "*"
+            - textbox "Github/Linkedin/blog Pergunta obrigatória" [ref=f2e140]: https://linkedin.com/in/erickwendel/ | https://blog.erickwendel.com.br/
+        - listitem [ref=f2e142]:
+          - heading "Participação em edições anteriores" [level=2] [ref=f2e144]
+        - listitem [ref=f2e145]:
+          - generic [ref=f2e147]:
+            - heading "Você já participou do NodeBR? Pergunta obrigatória" [level=3] [ref=f2e150]:
+              - generic [ref=f2e151]: Você já participou do NodeBR?
+              - generic "Pergunta obrigatória" [ref=f2e152]: "*"
+            - radiogroup "Você já participou do NodeBR? Pergunta obrigatória" [ref=f2e155]:
+              - generic [ref=f2e156]:
+                - generic [ref=f2e159]:
+                  - radio "Sim, como participante" [ref=f2e247] [cursor=pointer]
+                  - generic [ref=f2e161]: Sim, como participante
+                - generic [ref=f2e166]:
+                  - radio "Sim, como palestrante" [ref=f2e250] [cursor=pointer]
+                  - generic [ref=f2e168]: Sim, como palestrante
+                - generic [ref=f2e173]:
+                  - radio "Não" [ref=f2e253] [cursor=pointer]
+                  - generic [ref=f2e175]: Não
+        - listitem [ref=f2e178]:
+          - generic [ref=f2e180]:
+            - heading "Quantas vezes já palestrou ? Pergunta obrigatória" [level=3] [ref=f2e183]:
+              - generic [ref=f2e184]: Quantas vezes já palestrou ?
+              - generic "Pergunta obrigatória" [ref=f2e185]: "*"
+            - radiogroup "Quantas vezes já palestrou ? Pergunta obrigatória" [ref=f2e188]:
+              - generic [ref=f2e189]:
+                - generic [ref=f2e192]:
+                  - radio "Está será minha primeira vez" [ref=f2e256] [cursor=pointer]
+                  - generic [ref=f2e194]: Está será minha primeira vez
+                - generic [ref=f2e199]:
+                  - radio "Menos de três vezes" [ref=f2e259] [cursor=pointer]
+                  - generic [ref=f2e201]: Menos de três vezes
+                - generic [ref=f2e206]:
+                  - radio "Mais de três vezes" [checked] [active] [ref=f2e262] [cursor=pointer]
+                  - generic [ref=f2e208]: Mais de três vezes
+      - generic [ref=f2e211]:
+        - generic [ref=f2e212]:
+          - button "Enviar" [ref=f2e214] [cursor=pointer]
+          - button "Limpar formulário" [ref=f2e219] [cursor=pointer]
+        - generic [ref=f2e223]: Nunca envie senhas pelo Google Formulários.
+    - generic [ref=f2e224]:
+      - generic [ref=f2e225]:
+        - text: Este conteúdo não foi criado nem aprovado pelo Google. -
+        - button "Entre em contato com o proprietário do formulário" [ref=f2e226]
+        - text: "-"
+        - link "Termos de Serviço" [ref=f2e227] [cursor=pointer]:
+          - /url: https://policies.google.com/terms
+        - text: "-"
+        - link "Política de Privacidade" [ref=f2e228] [cursor=pointer]:
+          - /url: https://policies.google.com/privacy
+        - paragraph [ref=f2e229]:
+          - text: Este formulário parece suspeito?
+          - link "Denunciar" [ref=f2e230] [cursor=pointer]:
+            - /url: https://docs.google.com/forms/u/0/d/e/1FAIpQLSc4jgNpCxR501xpke8533qbLT0Z6PWOc1Pu4Y3odIkLHpSOMQ/abuse
+      - link [ref=f2e232] [cursor=pointer]:
+        - /url: //www.google.com/forms/about/?utm_source=product&utm_medium=forms_logo&utm_campaign=forms
+        - img "Google" [ref=f2e233]
+        - text: Formulários
+  - generic [ref=f2e237]:
+    - button "ajuda e feedback" [ref=f2e238] [cursor=pointer]
+    - tooltip [aria-hidden] [ref=f2e241]: Ajuda e feedback

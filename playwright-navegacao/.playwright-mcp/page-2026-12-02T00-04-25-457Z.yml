@@ -1,0 +1,184 @@
+- generic [active] [ref=f1e1]:
+  - generic:
+    - link "Jump to navigation" [ref=f1e2] [cursor=pointer]:
+      - /url: "#navigation"
+    - link "Jump to content" [ref=f1e3] [cursor=pointer]:
+      - /url: "#main"
+  - generic [ref=f1e4]:
+    - banner [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - link [ref=f1e9] [cursor=pointer]:
+          - /url: /
+          - img "Sessionize" [ref=f1e10]
+        - navigation [ref=f1e12]:
+          - list [ref=f1e13]:
+            - listitem [ref=f1e14]:
+              - link "Speakers Directory" [ref=f1e15] [cursor=pointer]:
+                - /url: /speakers-directory
+            - listitem [ref=f1e16]:
+              - link "Favorites" [ref=f1e17] [cursor=pointer]:
+                - /url: /speakers-directory/favorites
+          - generic [ref=f1e18]:
+            - link "Login" [ref=f1e19] [cursor=pointer]:
+              - /url: /app
+            - link "Join for Free" [ref=f1e20] [cursor=pointer]:
+              - /url: /app/speaker/profile
+    - generic [ref=f1e21]:
+      - generic [ref=f1e24]:
+        - generic [ref=f1e25]:
+          - generic [ref=f1e26]:
+            - generic [ref=f1e27]:
+              - heading [level=2] [ref=f1e28]:
+                - link "# Speaker" [ref=f1e29] [cursor=pointer]:
+                  - /url: "#speaker"
+              - navigation [ref=f1e30]:
+                - list [ref=f1e31]:
+                  - listitem [ref=f1e32]:
+                    - link "English" [ref=f1e33] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f1e34]:
+                    - link "Spanish / Castilian" [ref=f1e35] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f1e36]:
+                    - link "Portuguese" [ref=f1e37] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e38]:
+              - heading "Erick Wendel" [level=1] [ref=f1e39]
+              - paragraph [ref=f1e40]: Professional Educator | Google Dev Expert | Microsoft MVP | GitHub Star | Node.js core team member
+              - paragraph [ref=f1e41]: São Paulo, Brazil
+              - paragraph [ref=f1e45]:
+                - text: Erick Wendel is an active Node.js core committer, Keynote Speaker, and professional educator. He has given over 100 tech talks in more than 20 different countries worldwide. He was awarded as a Node.js Specialist with the Google Developer Expert, Microsoft MVP, and GitHub Stars awards. Erick Wendel has trained more than 100K people around the world in his own company
+                - link "https://ew.academy" [ref=f1e46] [cursor=pointer]:
+                  - /url: https://ew.academy
+              - generic [ref=f1e47]:
+                - heading "Badges" [level=3] [ref=f1e48]
+                - list [ref=f1e49]:
+                  - listitem [ref=f1e50]:
+                    - link [ref=f1e51] [cursor=pointer]:
+                      - /url: /most-active-speakers-2023/
+                      - img "Most Active Speaker 2023" [ref=f1e52]
+              - generic [ref=f1e53]:
+                - heading "Area of Expertise" [level=3] [ref=f1e54]
+                - list [ref=f1e55]:
+                  - listitem [ref=f1e56]: Information & Communications Technology
+              - generic [ref=f1e59]:
+                - heading "Topics" [level=3] [ref=f1e60]
+                - list [ref=f1e61]:
+                  - listitem [ref=f1e62]: javascript
+                  - listitem [ref=f1e63]: node
+                  - listitem [ref=f1e64]: nodered
+                  - listitem [ref=f1e65]: docker
+                  - listitem [ref=f1e66]: kubernetes
+                  - listitem [ref=f1e67]: iot
+                  - listitem [ref=f1e68]: JavaScriptCore
+                  - listitem [ref=f1e69]: internet of things
+                  - listitem [ref=f1e70]: Artificial Inteligence
+                  - listitem [ref=f1e71]: Web AI
+                  - listitem [ref=f1e72]: Model Context Protocol (MCP)
+                  - listitem [ref=f1e73]: Machine Learning and Artificial Intelligence
+          - generic [ref=f1e74]:
+            - generic [ref=f1e75]:
+              - heading [level=2] [ref=f1e76]:
+                - link "# Sessions" [ref=f1e77] [cursor=pointer]:
+                  - /url: "#sessions"
+              - navigation [ref=f1e78]:
+                - list [ref=f1e79]:
+                  - listitem [ref=f1e80]:
+                    - link "All" [ref=f1e81] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f1e82]:
+                    - link "English" [ref=f1e83] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f1e84]:
+                    - link "Spanish / Castilian" [ref=f1e85] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f1e86]:
+                    - link "Portuguese" [ref=f1e87] [cursor=pointer]:
+                      - /url: "#"
+            - generic [ref=f1e88]:
+              - generic [ref=f1e94]:
+                - 'heading "FullStack Monitoring with Open Telemetry: End-to-End Observability for Modern Applications en es pt" [level=3] [ref=f1e95]':
+                  - 'link "FullStack Monitoring with Open Telemetry: End-to-End Observability for Modern Applications" [ref=f1e96] [cursor=pointer]':
+                    - /url: /s/erickwendel/fullstack-monitoring-with-open-telemetry-end-to-en/125108
+                  - generic [ref=f1e97]:
+                    - generic "English" [ref=f1e98]: en
+                    - generic "Spanish / Castilian" [ref=f1e99]: es
+                    - generic "Portuguese" [ref=f1e100]: pt
+                - paragraph [ref=f1e101]: "In this talk, I’ll show how to instrument applications end-to-end with OpenTelemetry, capturing metrics, traces, and logs across the entire request lifecycle. You’ll learn to pinpoint errors, understand why they happen, and fix them faster—guided by real-world examples and a starter template for quick adoption.You’ll also see how to turn telemetry into automated insights using MCPs (Model Context Protocol) to generate reports from your observability stack—for example, using a Grafana MCP to produce incident summaries, release health reports, and “what changed?” diagnostics with open-source tooling.Outline- Why full-stack observability matters: from browser to database- OpenTelemetry fundamentals: metrics, traces, logs, and context propagation- JavaScript + Node.js instrumentation: where to add signals (and why)- Correlation in practice: connecting errors, traces, logs, and user impact- Detecting anomalies: SLOs, alerting, and actionable dashboards- Export pipelines: OpenTelemetry Collector and common open-source backends- AI-assisted ops with MCP: generating reports from Grafana (and other tools)- A starter template + rollout strategy: incremental adoption without breaking prod"
+                - paragraph
+              - generic [ref=f1e107]:
+                - heading "The Revolution of Embedded AI in the Browsers en es pt" [level=3] [ref=f1e108]:
+                  - link "The Revolution of Embedded AI in the Browsers" [ref=f1e109] [cursor=pointer]:
+                    - /url: /s/erickwendel/the-revolution-of-embedded-ai-in-the-browsers/146881
+                  - generic [ref=f1e110]:
+                    - generic "English" [ref=f1e111]: en
+                    - generic "Spanish / Castilian" [ref=f1e112]: es
+                    - generic "Portuguese" [ref=f1e113]: pt
+                - paragraph [ref=f1e114]: "In this session, I’ll reveal how the web is entering a new era with AI running natively inside browsers. We’ll explore Chrome’s initiative to embed models directly in the runtime, the emerging consensus among browsers to define a common future for Web AI, and how this paves the way for a new “Web 4.0” — the agentic web. You’ll also gain insights into the latest Chrome AI APIs, see what’s already possible today, and discover how these capabilities will transform the way we build intelligent web applications.Outline- Embedded AI: Chrome’s initiative to ship models in the browser- Cross-Browser Consensus: Aligning on the future of Web AI- Web 4.0 Vision: The rise of the agentic web- Chrome AI APIs: What developers can build today- Real-World Use Cases: Practical examples of AI-powered web apps"
+                - paragraph
+              - generic [ref=f1e120]:
+                - 'heading "Web AI Beyond Chat: Genetic Algorithms, RL, and Transformers.js on the Edge en es pt" [level=3] [ref=f1e121]':
+                  - 'link "Web AI Beyond Chat: Genetic Algorithms, RL, and Transformers.js on the Edge" [ref=f1e122] [cursor=pointer]':
+                    - /url: /s/erickwendel/web-ai-beyond-chat-genetic-algorithms-rl-and-trans/161593
+                  - generic [ref=f1e123]:
+                    - generic "English" [ref=f1e124]: en
+                    - generic "Spanish / Castilian" [ref=f1e125]: es
+                    - generic "Portuguese" [ref=f1e126]: pt
+                - paragraph [ref=f1e127]: "Web AI isn’t just “call an LLM API.” In this talk, you’ll explore a practical toolkit for building AI features that run directly in the browser and Node.js—without per-request costs and with privacy-first defaults. You’ll go beyond chat and cover Genetic Algorithms (optimization), Reinforcement Learning (decision-making agents), and Transformers.js as a runtime for running transformer-based models in JavaScript for vision, embeddings, classification, and more. You’ll also see how to add a local knowledge layer using SQLite compiled to WebAssembly to enable RAG-style experiences fully on-device.Outline- Web AI without vendor lock-in: what’s possible today- Genetic Algorithms: fast optimization and creative search- Reinforcement Learning: agents that learn by trial and reward- Transformers.js: running transformer models in browser/Node (not just chat)- Local RAG: embeddings + retrieval + SQLite/WASM- Shipping to mobile/desktop: Workers, performance, and UX patterns"
+                - paragraph
+              - generic [ref=f1e133]:
+                - heading "55 Hours, 770M Tokens, and One Browser-Native Canva Alternative en es pt" [level=3] [ref=f1e134]:
+                  - link "55 Hours, 770M Tokens, and One Browser-Native Canva Alternative" [ref=f1e135] [cursor=pointer]:
+                    - /url: /s/erickwendel/55-hours-770m-tokens-and-one-browser-native-canva-/180558
+                  - generic [ref=f1e136]:
+                    - generic "English" [ref=f1e137]: en
+                    - generic "Spanish / Castilian" [ref=f1e138]: es
+                    - generic "Portuguese" [ref=f1e139]: pt
+                - paragraph [ref=f1e140]: "In this session, I’ll reveal what happens when you stop using AI as autocomplete and start treating it as a long-running engineering partner. I’ll share how I used Codex across multiple worktrees to build LocalStudio.dev, a browser-native, local-first alternative to tools like Canva and Keynote, with more than 770M logged tokens and a longest uninterrupted agent run of around 20 hours.We’ll explore the workflow behind the project: spec-driven development with Superpowers, parallel worktree-based implementation, custom Codex skills, and later end-to-end test coverage to stabilize the product. You’ll see how the project evolved from idea to working app, what broke along the way, and what I learned about using AI agents for real software engineering beyond toy demos.Outline- The Experiment: 770M logged tokens and a 20-hour uninterrupted agent run- LocalStudio.dev: building a browser-native Canva/Keynote alternative- Worktree-Based Development: running parallel Codex tasks without blocking the main project- Spec-Driven Development: using Superpowers to guide planning and implementation- Custom Skills: repeatable workflows for planning, testing, memory, and reviews- E2E Stabilization: using Playwright coverage to find bugs and harden the app- Lessons Learned: what worked, what failed, and how to run better agentic coding sessions"
+                - paragraph
+        - generic [ref=f1e142]:
+          - figure [ref=f1e144]
+          - generic [ref=f1e146]:
+            - heading "Links" [level=3] [ref=f1e147]
+            - list [ref=f1e148]:
+              - listitem [ref=f1e149]:
+                - link "@erickwendel_" [ref=f1e150] [cursor=pointer]:
+                  - /url: https://twitter.com/erickwendel_
+              - listitem [ref=f1e153]:
+                - link "LinkedIn" [ref=f1e154] [cursor=pointer]:
+                  - /url: https://linkedin.com/in/erickwendel/
+              - listitem [ref=f1e157]:
+                - link "Facebook" [ref=f1e158] [cursor=pointer]:
+                  - /url: http://facebook.com/page.erickwendel
+              - listitem [ref=f1e161]:
+                - link "Instagram" [ref=f1e162] [cursor=pointer]:
+                  - /url: https://instagram.com/erickwendel_
+              - listitem [ref=f1e165]:
+                - link "Blog" [ref=f1e166] [cursor=pointer]:
+                  - /url: https://blog.erickwendel.com.br
+              - listitem [ref=f1e169]:
+                - link "Company" [ref=f1e170] [cursor=pointer]:
+                  - /url: https://erickwendel.com/
+              - listitem [ref=f1e173]:
+                - link "Youtube" [ref=f1e174] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@ErickWendelAcademy
+          - generic [ref=f1e177]:
+            - heading "Actions" [level=3] [ref=f1e178]
+            - generic [ref=f1e179]:
+              - button "Favorite" [ref=f1e180] [cursor=pointer]
+              - button "Contact" [ref=f1e183] [cursor=pointer]
+      - generic [ref=f1e187]:
+        - paragraph [ref=f1e188]:
+          - text: Please note that Sessionize is not responsible for the accuracy or validity of the data provided by speakers. If you suspect this profile to be fake or spam, please
+          - link "let us know" [ref=f1e189] [cursor=pointer]:
+            - /url: "#"
+          - text: .
+        - link "Jump to top" [ref=f1e190] [cursor=pointer]:
+          - /url: "#main"
+    - text: Copied
+  - generic [ref=f1e196]:
+    - generic [ref=f1e197] [cursor=pointer]: ✖
+    - generic [ref=f1e198]:
+      - text: We use cookies to improve your browsing experience.
+      - link "Details" [ref=f1e199] [cursor=pointer]:
+        - /url: /privacy-policy/

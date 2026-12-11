@@ -1,0 +1,22 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - link "ErickWendel" [ref=f1e4] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f1e6] [cursor=pointer]
+  - generic [ref=f1e9]:
+    - generic [ref=f1e10]:
+      - generic [ref=f1e11]: EN-US
+      - link "Erick WendelTalks" [ref=f1e13] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e14] [cursor=pointer]
+    - generic [ref=f1e17]:
+      - link "TALKS" [ref=f1e19] [cursor=pointer]:
+        - /url: /talks
+      - link "POSTS" [ref=f1e21] [cursor=pointer]:
+        - /url: /posts/1
+      - link "VIDEOS" [ref=f1e23] [cursor=pointer]:
+        - /url: /videos/1
+      - link "ABOUT" [ref=f1e25]:
+        - /url: /about
+      - link "COURSES" [ref=f1e27] [cursor=pointer]:
+        - /url: http://cursos.erickwendel.com.br?origin=timeline

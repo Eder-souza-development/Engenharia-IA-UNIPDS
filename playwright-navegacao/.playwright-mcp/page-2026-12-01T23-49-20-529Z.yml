@@ -1,0 +1,286 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "ErickWendel" [ref=e4] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e6] [cursor=pointer]
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]: EN-US
+      - link "Erick WendelTalks" [ref=e13] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e14] [cursor=pointer]
+    - generic [ref=e17]:
+      - link "TALKS" [ref=e19] [cursor=pointer]:
+        - /url: /talks
+      - link "POSTS" [ref=e21] [cursor=pointer]:
+        - /url: /posts/1
+      - link "VIDEOS" [ref=e23] [cursor=pointer]:
+        - /url: /videos/1
+      - link "ABOUT" [ref=e25] [cursor=pointer]:
+        - /url: /about
+      - link "COURSES" [ref=e27] [cursor=pointer]:
+        - /url: http://cursos.erickwendel.com.br?origin=timeline
+  - generic [ref=e30]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: Erick Wendel
+        - generic [ref=e38]: Talks
+      - generic [ref=e39]: Let's conquer the world
+      - generic [ref=e41]: "#DaZLParaOMundo"
+      - generic [ref=e45]: EN-US
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e56]: Talks (159)
+        - generic [ref=e58]:
+          - link "Map":
+            - /url: /talks
+            - button "Map"
+          - link [ref=e59] [cursor=pointer]:
+            - /url: /talks/1
+            - button "Table" [ref=e60]
+      - img [ref=e62]:
+        - generic [ref=e241]:
+          - link [ref=e242] [cursor=pointer]:
+            - /url: /talks/country/Brazil
+          - link [ref=e244] [cursor=pointer]:
+            - /url: /talks/country/United States
+          - link [ref=e246] [cursor=pointer]:
+            - /url: /talks/country/Netherlands
+          - link [ref=e248] [cursor=pointer]:
+            - /url: /talks/country/Colombia
+          - link [ref=e250] [cursor=pointer]:
+            - /url: /talks/country/Germany
+          - link [ref=e252] [cursor=pointer]:
+            - /url: /talks/country/Israel
+          - link [ref=e254] [cursor=pointer]:
+            - /url: /talks/country/Spain
+          - link [ref=e256] [cursor=pointer]:
+            - /url: /talks/country/Uruguay
+          - link [ref=e258] [cursor=pointer]:
+            - /url: /talks/country/Canada
+          - link [ref=e260] [cursor=pointer]:
+            - /url: /talks/country/Italy
+          - link [ref=e262] [cursor=pointer]:
+            - /url: /talks/country/Greece
+          - link [ref=e264] [cursor=pointer]:
+            - /url: /talks/country/Ukraine
+          - link [ref=e266] [cursor=pointer]:
+            - /url: /talks/country/South Korea
+          - link [ref=e268] [cursor=pointer]:
+            - /url: /talks/country/United Kingdom
+          - link [ref=e270] [cursor=pointer]:
+            - /url: /talks/country/Belgium
+          - link [ref=e272] [cursor=pointer]:
+            - /url: /talks/country/Norway
+          - link [ref=e274] [cursor=pointer]:
+            - /url: /talks/country/Portugal
+          - link [ref=e276] [cursor=pointer]:
+            - /url: /talks/country/Romania
+          - link [ref=e278] [cursor=pointer]:
+            - /url: /talks/country/Chile
+          - link [ref=e280] [cursor=pointer]:
+            - /url: /talks/country/Croatia
+          - link [ref=e282] [cursor=pointer]:
+            - /url: /talks/country/Costa Rica
+          - link [ref=e284] [cursor=pointer]:
+            - /url: /talks/country/Ecuador
+          - link [ref=e286] [cursor=pointer]:
+            - /url: /talks/country/Argentina
+    - generic [ref=e288]:
+      - generic [ref=e290]:
+        - generic [ref=e291]: World Talks
+        - generic [ref=e292]:
+          - generic [ref=e293]:
+            - generic [ref=e294]: Country
+            - generic [ref=e295]: Talks
+          - generic [ref=e296]:
+            - generic [ref=e298]:
+              - generic [ref=e299]: 🇧🇷Brazil
+              - generic [ref=e300]: "108"
+              - link [ref=e301] [cursor=pointer]:
+                - /url: /talks/country/Brazil
+                - button "Detail" [ref=e302]
+            - generic [ref=e307]:
+              - generic [ref=e308]: 🇺🇸United States
+              - generic [ref=e309]: "13"
+              - link [ref=e310] [cursor=pointer]:
+                - /url: /talks/country/United States
+                - button "Detail" [ref=e311]
+            - generic [ref=e316]:
+              - generic [ref=e317]: 🇳🇱Netherlands
+              - generic [ref=e318]: "5"
+              - link [ref=e319] [cursor=pointer]:
+                - /url: /talks/country/Netherlands
+                - button "Detail" [ref=e320]
+            - generic [ref=e325]:
+              - generic [ref=e326]: 🇨🇴Colombia
+              - generic [ref=e327]: "4"
+              - link [ref=e328] [cursor=pointer]:
+                - /url: /talks/country/Colombia
+                - button "Detail" [ref=e329]
+            - generic [ref=e334]:
+              - generic [ref=e335]: 🇩🇪Germany
+              - generic [ref=e336]: "3"
+              - link [ref=e337] [cursor=pointer]:
+                - /url: /talks/country/Germany
+                - button "Detail" [ref=e338]
+            - generic [ref=e343]:
+              - generic [ref=e344]: 🇮🇱Israel
+              - generic [ref=e345]: "3"
+              - link [ref=e346] [cursor=pointer]:
+                - /url: /talks/country/Israel
+                - button "Detail" [ref=e347]
+            - generic [ref=e352]:
+              - generic [ref=e353]: 🇪🇸Spain
+              - generic [ref=e354]: "3"
+              - link [ref=e355] [cursor=pointer]:
+                - /url: /talks/country/Spain
+                - button "Detail" [ref=e356]
+            - generic [ref=e361]:
+              - generic [ref=e362]: 🇺🇾Uruguay
+              - generic [ref=e363]: "2"
+              - link [ref=e364] [cursor=pointer]:
+                - /url: /talks/country/Uruguay
+                - button "Detail" [ref=e365]
+            - generic [ref=e370]:
+              - generic [ref=e371]: 🇨🇦Canada
+              - generic [ref=e372]: "2"
+              - link [ref=e373] [cursor=pointer]:
+                - /url: /talks/country/Canada
+                - button "Detail" [ref=e374]
+            - generic [ref=e379]:
+              - generic [ref=e380]: 🇮🇹Italy
+              - generic [ref=e381]: "2"
+              - link [ref=e382] [cursor=pointer]:
+                - /url: /talks/country/Italy
+                - button "Detail" [ref=e383]
+            - generic [ref=e388]:
+              - generic [ref=e389]: 🇬🇷Greece
+              - generic [ref=e390]: "2"
+              - link [ref=e391] [cursor=pointer]:
+                - /url: /talks/country/Greece
+                - button "Detail" [ref=e392]
+            - generic [ref=e397]:
+              - generic [ref=e398]: 🇺🇦Ukraine
+              - generic [ref=e399]: "1"
+              - link [ref=e400] [cursor=pointer]:
+                - /url: /talks/country/Ukraine
+                - button "Detail" [ref=e401]
+            - generic [ref=e406]:
+              - generic [ref=e407]: 🇰🇷South Korea
+              - generic [ref=e408]: "1"
+              - link [ref=e409] [cursor=pointer]:
+                - /url: /talks/country/South Korea
+                - button "Detail" [ref=e410]
+            - generic [ref=e415]:
+              - generic [ref=e416]: 🇬🇧United Kingdom
+              - generic [ref=e417]: "1"
+              - link [ref=e418] [cursor=pointer]:
+                - /url: /talks/country/United Kingdom
+                - button "Detail" [ref=e419]
+            - generic [ref=e424]:
+              - generic [ref=e425]: 🇧🇪Belgium
+              - generic [ref=e426]: "1"
+              - link [ref=e427] [cursor=pointer]:
+                - /url: /talks/country/Belgium
+                - button "Detail" [ref=e428]
+            - generic [ref=e433]:
+              - generic [ref=e434]: 🇳🇴Norway
+              - generic [ref=e435]: "1"
+              - link [ref=e436] [cursor=pointer]:
+                - /url: /talks/country/Norway
+                - button "Detail" [ref=e437]
+            - generic [ref=e442]:
+              - generic [ref=e443]: 🇵🇹Portugal
+              - generic [ref=e444]: "1"
+              - link [ref=e445] [cursor=pointer]:
+                - /url: /talks/country/Portugal
+                - button "Detail" [ref=e446]
+            - generic [ref=e451]:
+              - generic [ref=e452]: 🇷🇴Romania
+              - generic [ref=e453]: "1"
+              - link [ref=e454] [cursor=pointer]:
+                - /url: /talks/country/Romania
+                - button "Detail" [ref=e455]
+            - generic [ref=e460]:
+              - generic [ref=e461]: 🇨🇱Chile
+              - generic [ref=e462]: "1"
+              - link [ref=e463] [cursor=pointer]:
+                - /url: /talks/country/Chile
+                - button "Detail" [ref=e464]
+            - generic [ref=e469]:
+              - generic [ref=e470]: 🇭🇷Croatia
+              - generic [ref=e471]: "1"
+              - link [ref=e472] [cursor=pointer]:
+                - /url: /talks/country/Croatia
+                - button "Detail" [ref=e473]
+            - generic [ref=e478]:
+              - generic [ref=e479]: 🇨🇷Costa Rica
+              - generic [ref=e480]: "1"
+              - link [ref=e481] [cursor=pointer]:
+                - /url: /talks/country/Costa Rica
+                - button "Detail" [ref=e482]
+            - generic [ref=e487]:
+              - generic [ref=e488]: 🇪🇨Ecuador
+              - generic [ref=e489]: "1"
+              - link [ref=e490] [cursor=pointer]:
+                - /url: /talks/country/Ecuador
+                - button "Detail" [ref=e491]
+            - generic [ref=e496]:
+              - generic [ref=e497]: 🇦🇷Argentina
+              - generic [ref=e498]: "1"
+              - link [ref=e499] [cursor=pointer]:
+                - /url: /talks/country/Argentina
+                - button "Detail" [ref=e500]
+      - generic [ref=e505]:
+        - generic [ref=e506]: All Talks (159)
+        - generic [ref=e508]:
+          - textbox [ref=e511]
+          - generic [ref=e514]:
+            - generic [ref=e516]: Past Talks
+            - generic [ref=e518]: Future talks
+          - generic [ref=e519]:
+            - link "55 Hours, 770M Tokens, and One Browser-Native Canva Alternative Web AI Summit 2026 2026-10-30" [ref=e522] [cursor=pointer]:
+              - /url: /talk/detail/6af3bc61e407fc7ca3f080fc
+              - generic [ref=e523]: 55 Hours, 770M Tokens, and One Browser-Native Canva Alternative
+              - generic [ref=e526]:
+                - generic [ref=e527]: Web AI Summit 2026
+                - generic [ref=e528]: 2026-10-30
+            - link "El secreto para procesar terabytes de datos en JavaScript Nerdearla Argentina 2026 2026-09-25" [ref=e531] [cursor=pointer]:
+              - /url: /talk/detail/6af3ba8be407fc7ca3f080f7
+              - generic [ref=e532]: El secreto para procesar terabytes de datos en JavaScript
+              - generic [ref=e535]:
+                - generic [ref=e536]: Nerdearla Argentina 2026
+                - generic [ref=e537]: 2026-09-25
+            - link "A Revolução da IA Embutida nos Navegadores DevFest Natal 2026 2026-09-19" [ref=e540] [cursor=pointer]:
+              - /url: /talk/detail/6af3b8dee407fc7ca3f080f3
+              - generic [ref=e541]: A Revolução da IA Embutida nos Navegadores
+              - generic [ref=e544]:
+                - generic [ref=e545]: DevFest Natal 2026
+                - generic [ref=e546]: 2026-09-19
+            - 'link "Web AI Beyond Chat: Genetic Algorithms, RL, and Transformers.js on the Edge RenderATL 2026 2026-08-13" [ref=e549] [cursor=pointer]':
+              - /url: /talk/detail/6af3b2084176cac3947e77bd
+              - generic [ref=e550]: "Web AI Beyond Chat: Genetic Algorithms, RL, and Transformers.js on the Edge"
+              - generic [ref=e553]:
+                - generic [ref=e554]: RenderATL 2026
+                - generic [ref=e555]: 2026-08-13
+            - link "55 Horas, 770M Tokens e Uma Alternativa ao Canva Rodando no Browser com Erick Wendel Devs builders com IA - Esquenta JSConfBR 2026-07-15" [ref=e558] [cursor=pointer]:
+              - /url: /talk/detail/6af3ad3e90086422af720761
+              - generic [ref=e559]: 55 Horas, 770M Tokens e Uma Alternativa ao Canva Rodando no Browser com Erick Wendel
+              - generic [ref=e562]:
+                - generic [ref=e563]: Devs builders com IA - Esquenta JSConfBR
+                - generic [ref=e564]: 2026-07-15
+            - 'link "FullStack Monitoring with Open Telemetry: End-to-End Observability for Modern Applications JSNation 2026 2026-06-11" [ref=e567] [cursor=pointer]':
+              - /url: /talk/detail/6af3a832e8a9babe7b664ccc
+              - generic [ref=e568]: "FullStack Monitoring with Open Telemetry: End-to-End Observability for Modern Applications"
+              - generic [ref=e571]:
+                - generic [ref=e572]: JSNation 2026
+                - generic [ref=e573]: 2026-06-11
+        - generic [ref=e576]:
+          - generic [ref=e577] [cursor=pointer]: "1"
+          - generic [ref=e579] [cursor=pointer]: "2"
+          - generic [ref=e581] [cursor=pointer]: "3"
+          - generic [ref=e583] [cursor=pointer]: "4"
+          - generic [ref=e585] [cursor=pointer]: "5"
+          - generic [ref=e587] [cursor=pointer]
+          - generic [ref=e590] [cursor=pointer]
