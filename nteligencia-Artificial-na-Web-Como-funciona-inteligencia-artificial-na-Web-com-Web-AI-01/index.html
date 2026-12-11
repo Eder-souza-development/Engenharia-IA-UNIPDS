@@ -1,0 +1,324 @@
+
+<!--
+    ELEMENTO DE SAÍDA
+
+    O elemento output será utilizado para apresentar na página
+    a resposta gerada pelo modelo de Inteligência Artificial.
+-->
+<output id="output"></output>
+
+
+<!-- https://www.jsdelivr.com/package/npm/markdown -->
+
+<!--
+    IMPORTAÇÃO DA BIBLIOTECA MARKDOWN
+
+    Carrega uma biblioteca JavaScript que converte textos escritos
+    em Markdown para HTML.
+
+    Exemplo:
+    **Olá**  ->  <strong>Olá</strong>
+
+    Isso permite apresentar respostas formatadas, com títulos,
+    listas, negrito e outros elementos.
+-->
+<script src="https://cdn.jsdelivr.net/npm/markdown@0.5.0/lib/markdown.min.js"></script>
+
+
+<script>
+
+    /*
+     * CAPTURA DO ELEMENTO HTML
+     *
+     * document.getElementById() localiza um elemento HTML
+     * pelo seu identificador (id).
+     *
+     * Nesse caso, estamos capturando o elemento output
+     * para inserir posteriormente a resposta da IA.
+     */
+    const output = document.getElementById('output');
+
+
+    /*
+     * FUNÇÃO ASSÍNCRONA IMEDIATAMENTE EXECUTADA (IIFE)
+     *
+     * Uma IIFE (Immediately Invoked Function Expression)
+     * é uma função criada e executada imediatamente.
+     *
+     * async permite utilizar await dentro da função.
+     *
+     * Isso é importante porque operações como criação de sessão
+     * e geração de respostas podem levar algum tempo.
+     *
+     * O ponto e vírgula antes da função evita conflitos
+     * com uma possível instrução anterior do JavaScript.
+     */
+    ; (async () => {
+
+
+        /*
+         * CONSULTA AOS PARÂMETROS DO MODELO
+         *
+         * LanguageModel.params() busca as configurações padrão
+         * disponibilizadas pela implementação da API.
+         *
+         * await aguarda a conclusão da operação assíncrona.
+         *
+         * O resultado é armazenado na variável params.
+         *
+         * ATENÇÃO:
+         * Esse método depende da versão e do contexto da API.
+         * Na Prompt API atual para páginas web, params() não
+         * está disponível em todas as implementações.
+         */
+        const params = await LanguageModel.params()
+
+
+        /*
+         * EXIBIÇÃO DOS PARÂMETROS
+         *
+         * console.log() apresenta informações no console
+         * do navegador, permitindo acompanhar os valores
+         * retornados pela API.
+         */
+        console.log("Language Model Params:", params);
+
+
+        /*
+         * TEMPERATURE (TEMPERATURA)
+         *
+         * Recupera a temperatura padrão do modelo.
+         *
+         * Temperature controla o grau de aleatoriedade
+         * na geração das respostas.
+         *
+         * Valores menores tendem a produzir respostas
+         * mais previsíveis.
+         *
+         * Valores maiores permitem respostas mais variadas.
+         *
+         * A disponibilidade desse parâmetro depende da API.
+         */
+        const temperature = params.defaultTemperature
+
+
+        /*
+         * TOP-K
+         *
+         * Recupera o valor padrão de topK.
+         *
+         * Top-K é uma estratégia de amostragem que limita
+         * a escolha dos próximos tokens aos K candidatos
+         * com maior probabilidade.
+         *
+         * Token é uma unidade de texto processada pelo modelo.
+         *
+         * Exemplo simplificado:
+         * Se topK = 5, o modelo considera os 5 candidatos
+         * mais prováveis na etapa de seleção do próximo token.
+         */
+        const topK = params.defaultTopK
+
+
+        /*
+         * PROMPT INICIAL (INITIAL PROMPTS)
+         *
+         * Define as instruções iniciais que orientam
+         * o comportamento do modelo de linguagem.
+         *
+         * É uma forma de estabelecer o contexto e o papel
+         * que o assistente deverá assumir durante a conversa.
+         */
+        const initialPrompts = [
+
+
+            /*
+             * ROLE: SYSTEM
+             *
+             * Identifica uma mensagem de instrução do sistema.
+             *
+             * CONTENT:
+             * Contém o texto que define o comportamento esperado
+             * do assistente.
+             *
+             * Neste exemplo, queremos respostas claras e objetivas.
+             */
+            {
+                role: 'system',
+                content: `Você é um assistente de IA que responde de forma clara e objetiva.`
+            }
+        ]
+
+
+        /*
+         * PERGUNTA DO USUÁRIO
+         *
+         * Armazena a pergunta que será enviada ao modelo.
+         *
+         * Neste exemplo, queremos descobrir quem inventou JavaScript.
+         */
+        const question = 'Quem inventou o JavaScript?'
+
+
+        /*
+         * INDICAÇÃO DE PROCESSAMENTO
+         *
+         * Atualiza o conteúdo do elemento output.
+         *
+         * Enquanto o modelo prepara a resposta,
+         * o usuário visualiza a mensagem de carregamento.
+         */
+        output.innerHTML = "Gerando resposta...";
+
+
+        /*
+         * CRIAÇÃO DA SESSÃO DO MODELO
+         *
+         * LanguageModel.create() inicializa uma sessão
+         * de conversação com o modelo de linguagem.
+         *
+         * A sessão permite enviar perguntas e receber respostas.
+         *
+         * expectedInputLanguages:
+         * Informa os idiomas esperados para as entradas.
+         *
+         * temperature:
+         * Define o nível de aleatoriedade da geração.
+         *
+         * topK:
+         * Define a estratégia de seleção dos próximos tokens.
+         *
+         * initialPrompts:
+         * Define as instruções iniciais do assistente.
+         *
+         * ATENÇÃO:
+         * A propriedade expectedInputLanguages e a chamada
+         * LanguageModel.params() pertencem a versões anteriores
+         * ou específicas da API.
+         * A implementação atual da Prompt API para páginas web
+         * utiliza outras configurações.
+         */
+        const session = await LanguageModel.create({
+            expectedInputLanguages: ["pt"],
+            temperature,
+            topK,
+            initialPrompts,
+        })
+
+
+        /*
+         * ENVIO DA PERGUNTA E GERAÇÃO EM STREAMING
+         *
+         * promptStreaming() envia a pergunta ao modelo
+         * e permite receber a resposta progressivamente.
+         *
+         * Diferentemente de uma geração tradicional,
+         * não precisamos esperar todo o texto ficar pronto.
+         *
+         * Os fragmentos são disponibilizados conforme
+         * o modelo vai produzindo a resposta.
+         *
+         * role: user identifica que a mensagem foi enviada
+         * pelo usuário.
+         *
+         * content contém o texto da pergunta.
+         */
+        const responseStream = await session.promptStreaming([
+            {
+                role: 'user',
+                content: question
+            }
+        ])
+
+
+        /*
+         * LIMPEZA DA SAÍDA
+         *
+         * Remove a mensagem "Gerando resposta..."
+         * para preparar o elemento HTML para receber
+         * o conteúdo gerado pelo modelo.
+         */
+        output.innerHTML = ""
+
+
+        /*
+         * ARMAZENAMENTO DA RESPOSTA COMPLETA
+         *
+         * Inicializa uma string vazia.
+         *
+         * Cada novo fragmento recebido será concatenado
+         * nessa variável até formar a resposta completa.
+         */
+        let fullText = ""
+
+
+        /*
+         * LEITURA DO STREAMING
+         *
+         * for await percorre os fragmentos recebidos
+         * de forma assíncrona.
+         *
+         * Cada token representa um fragmento de texto
+         * produzido pelo modelo.
+         *
+         * O loop continua até que o modelo termine
+         * de gerar a resposta.
+         */
+        for await (const token of responseStream) {
+
+
+            /*
+             * CONCATENAÇÃO DOS TOKENS
+             *
+             * Acrescenta o fragmento atual ao texto anterior.
+             *
+             * Exemplo:
+             *
+             * Token 1: "JavaScript"
+             * Token 2: " foi"
+             * Token 3: " criado"
+             *
+             * fullText: "JavaScript foi criado"
+             *
+             * Assim, conseguimos reconstruir a resposta completa.
+             */
+            fullText += token;
+
+
+            /*
+             * CONVERSÃO DE MARKDOWN PARA HTML
+             *
+             * markdown.toHTML() converte o texto acumulado
+             * em HTML para apresentar a resposta formatada.
+             *
+             * Exemplo:
+             *
+             * Markdown:
+             * ## JavaScript
+             * **Criado por Brendan Eich**
+             *
+             * HTML gerado:
+             * <h2>JavaScript</h2>
+             * <p><strong>Criado por Brendan Eich</strong></p>
+             *
+             * innerHTML atualiza o conteúdo visual do elemento
+             * output a cada novo fragmento recebido.
+             */
+            output.innerHTML = markdown.toHTML(fullText);
+
+
+            // console.log(token)
+
+            /*
+             * COMENTÁRIO ORIGINAL PRESERVADO
+             *
+             * Se descomentarmos console.log(token),
+             * poderemos acompanhar individualmente cada fragmento
+             * recebido durante a geração da resposta.
+             */
+
+        }
+
+    })();
+
+</script>
