@@ -1,0 +1,15 @@
+{
+  "name": "exemplo-06-playwright-testes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright tests for the vanilla-js-web-app-example",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
